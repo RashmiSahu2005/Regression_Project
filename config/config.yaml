@@ -1,0 +1,46 @@
+# ==========================
+# Dataset Configuration
+# ==========================
+
+dataset:
+  path: notebook/data/indian_tech_jobs_2026.csv
+  target_column: salary_midpoint_lpa
+
+# ==========================
+# Data Split Configuration
+# ==========================
+
+split:
+  test_size: 0.2
+  random_state: 42
+
+# ==========================
+# Artifact Paths
+# ==========================
+
+artifacts:
+  root_dir: artifacts
+
+  raw_data_path: artifacts/raw.csv
+  train_data_path: artifacts/train.csv
+  test_data_path: artifacts/test.csv
+
+  validation_report_path: artifacts/validation_status.txt
+
+  preprocessor_path: artifacts/preprocessor.pkl
+
+# ==========================
+# Model Paths
+# ==========================
+
+model:
+  model_dir: saved_models
+  model_path: saved_models/model.pkl
+
+# ==========================
+# Training Configuration
+# ==========================
+
+training:
+  cv: 5
+  scoring: r2
